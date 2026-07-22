@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SLOT MACHINE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container" role="main">
+        <h1>Pink Na Slot Machine</h1>
+
+        <section class="stats" aria-label="Game stats">
+            <div class="card">
+                <span>💰 Coins</span>
+                <span id="coins">1000</span>
+            </div>
+
+            <div class="card">
+                <span>🎯 Bet</span>
+                <span id="betAmount">50</span>
+            </div>
+        </section>
+
+        <section class="machine" aria-label="Slot machine">
+            <div class="reel">
+                <div class="symbol" id="r1">🍒</div>
+            </div>
+
+            <div class="reel">
+                <div class="symbol" id="r2">🍋</div>
+            </div>
+
+            <div class="reel">
+                <div class="symbol" id="r3">🍉</div>
+            </div>
+
+            <div class="lever-container" aria-label="Lever">
+                <div class="lever-track"></div>
+                <div id="lever" class="lever">
+                    <div class="lever-stick"></div>
+                    <div class="lever-ball"></div>
+                </div>
+            </div>
+        </section>
+
+        <h2 id="message" aria-live="polite">🍀 Good Luck!</h2>
+
+        <div class="buttons" role="group" aria-label="Game controls">
+            <button type="button" onclick="changeBet(-10)" aria-label="Decrease bet">
+                ➖ Bet
+            </button>
+
+            <button type="button" class="spin" onclick="pullLever()" aria-label="Spin the reels">
+                SPIN
+            </button>
+
+            <button type="button" onclick="changeBet(10)" aria-label="Increase bet">
+                ➕ Bet
+            </button>
+        </div>
+    </main>
+
+    <div class="background" aria-hidden="true">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+        <div class="blob blob3"></div>
+        <div id="stars"></div>
+    </div>
+
+    <div id="hearts-container"></div>
+    <div id="sparkles-container"></div>
+    <div id="coin-container"></div>
+    <div id="confetti-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
